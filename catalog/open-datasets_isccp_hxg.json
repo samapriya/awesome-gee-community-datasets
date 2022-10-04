@@ -28,7 +28,7 @@
         {
             "title": "Run the example for International Satellite Cloud Climatology Project: HXG Cloud Cover in the Google Playground",
             "rel": "related",
-            "href": "https://code.earthengine.google.com/b322661badd81a08a13d5ad8b5822089",
+            "href": "https://code.earthengine.google.com/?scriptPath=users/sat-io/awesome-gee-catalog-examples:weather-climate/HXG-CLOUD-COVER",
             "type": "text/html",
             "code": "JavaScript"
         },
