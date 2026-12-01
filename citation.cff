@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+type: dataset
+message: "If you use this community catalog, please cite both the catalog dataset and the associated paper."
+title: "Awesome GEE Community Catalog"
+authors:
+  - family-names: "Roy"
+    given-names: "Samapriya"
+  - family-names: "Majumdar"
+    given-names: "Sayantan"
+  - family-names: "Swetnam"
+    given-names: "Tyson L."
+repository-code: "https://github.com/samapriya/awesome-gee-community-datasets"
+url: "https://gee-community-catalog.org"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Roy"
+      given-names: "Samapriya"
+    - family-names: "Majumdar"
+      given-names: "Sayantan"
+    - family-names: "Swetnam"
+      given-names: "Tyson L."
+  title: "A community data commons for equitable Earth science"
+  journal: "Earth's Future"
+  volume: 14
+  year: 2026
+  doi: "10.1029/2026EF009796"
