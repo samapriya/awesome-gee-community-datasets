@@ -27,8 +27,8 @@ https://gee-community-catalog.org/
 #### Citation
 
 ```
-Roy, S., Majumdar, S., & Swetnam, T. (2026). A community data commons for equitable Earth Science. AGU Earth’s Future (accepted).
-Preprint: https://doi.org/10.31223/X5WN4J
+Roy, S., Majumdar, S., & Swetnam, T. L. (2026). A community data commons for equitable Earth science. Earth's Future, 14, e2026EF009796.
+https://doi.org/10.1029/2026EF009796
 ```
 
 #### Catalog Release Citation
