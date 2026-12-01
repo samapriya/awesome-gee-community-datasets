@@ -1,8 +1,5 @@
 # NAIP-CHM 0.6-meter Resolution Canopy Height Model for CONUS
 
-!!! note "Preprint Notice"
-    This dataset is associated with a **non-peer-reviewed preprint** submitted to bioRxiv (December 12, 2025; updated April 29, 2026). The methodology and results have not yet undergone formal peer review. Users are encouraged to review the [preprint](https://doi.org/10.64898/2025.12.12.694075) directly and exercise appropriate caution when citing or applying this dataset in research.
-
 Above-ground vertical structure is a critical variable for ecosystem monitoring, carbon accounting, wildfire modeling, and land management. To address the high cost and limited coverage of airborne lidar, the [Numerical Terradynamic Simulation Group (NTSG)](https://www.umt.edu/numerical-terradynamic-simulation-group/) at the University of Montana developed **NAIP-CHM** — a 0.6-meter resolution canopy height and structure model (CHM) covering the **contiguous United States (CONUS)**. Functionally acting as a normalized Digital Surface Model (nDSM), the dataset characterizes the full vertical structure of the landscape — including vegetation, buildings, and infrastructure — rather than masking human-made features as forestry-specific products do. This design makes NAIP-CHM uniquely suited for applications in the wildland-urban interface, rangeland management, and open-canopy ecosystems where existing products have historically struggled.
 
 The model was built from NAIP 4-band aerial imagery (2012–2023, with 96% acquired in 2022–2023) using a U-Net convolutional neural network enhanced with Convolutional Block Attention Modules (CBAM) and Feature-wise Linear Modulation (FiLM) conditioning. Training used a peer-reviewed, publicly available dataset of over 22.8 million co-registered NAIP and lidar-derived CHM pairs stratified by EPA Level III ecoregion and NLCD land cover class — with grassland and shrubland classes intentionally oversampled to improve performance in open-canopy environments. The model achieved an overall pixel-wise **RMSE of 2.28 m and r² of 0.87** on an independent test set of 2.27 million tiles. Read the [preprint here](https://doi.org/10.64898/2025.12.12.694075).
@@ -33,9 +30,8 @@ Unlike many canopy height products that mask infrastructure to support carbon-on
 #### Citation
 
 ```
-Morford, S. L., Allred, B. W., Coons, S. P., Marcozzi, A. A., McCord, S. E., Smith, J. T.,
-& Naugle, D. E. (2026). A 0.6-meter resolution canopy height model for the contiguous
-United States. Sci Data. https://doi.org/10.1038/s41597-026-07549-w
+Morford, S.L., Allred, B.W., Coons, S.P. et al. A 0.6-meter resolution canopy height model for the contiguous United States.
+Sci Data 13, 1207 (2026). https://doi.org/10.1038/s41597-026-07549-w
 ```
 
 ![naip_chm](../images/naip_chm_conus.gif)
