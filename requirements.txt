@@ -1,4 +1,7 @@
 # Pinned to the version the migration was verified against.
 # The old repo had no dependency file at all — the only pinning lived inline in
 # the `uv pip install --system` block of .github/workflows/publish-site.yml.
-zensical==0.0.53
+# 0.1.4: needed for the native llmstxt plugin (added in 0.0.67), which writes
+# site/llms.txt and a Markdown copy of each page. Verified locally against
+# 0.0.53: same pages, same footer dates/committers, same rendering.
+zensical==0.1.4
