@@ -3,6 +3,14 @@
 ![GEE Community Datasets](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/samapriya/34bc0c1280d475d3a69e3b60a706226e/raw/community.json)
 ![GitHub Release](https://img.shields.io/github/v/release/samapriya/awesome-gee-community-datasets)
 
+#### Updated 2026-12-04
+- Added [Community Catalog Publication](https://gee-community-catalog.org/reference/) for quick citation per page
+- Added [Global Canopy Atlas(GCA)](https://gee-community-catalog.org/projects/gca)
+- Updated citation for [NAIP-CHM 0.6-meter Resolution Canopy Height Model for CONUS](https://gee-community-catalog.org/projects/naip_chm_conu)
+- Updated [PRISM 800m Daily Datasets](https://gee-community-catalog.org/projects/prism_daily)
+- Updated daily updates to [USGS Global Earthquake dataset](https://gee-community-catalog.org/projects/global_earthquakes)
+- Updated Weekly updates to [USDM drought monitor](https://gee-community-catalog.org/projects/usdm/)
+
 #### Updated 2026-10-23
 - Added [Vantor (Maxar) Open Data: Hurricane Simon (Mexico) 2026](https://gee-community-catalog.org/projects/hurricane_simon_2026)
 - Added [Planet Labs Disaster Data: Panama Earthquake (Azuero Peninsula) 2026](https://gee-community-catalog.org/projects/panama_earthquake_2026)

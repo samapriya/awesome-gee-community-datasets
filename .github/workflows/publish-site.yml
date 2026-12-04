@@ -152,7 +152,7 @@ jobs:
           test -f site/repo-stats.json
           test -d site/assets/avatars
           test -f site/llms.txt                   # written by the llmstxt plugin
-          grep -q "10.1029/2026EF009796" site/llms.txt   # mandatory citation present
+          grep -q "10.1029/2026EF009796" site/llms.txt   # catalog citation present
           test -f site/projects/fabdem/index.md   # Markdown copies of pages
           echo "thumbnails:   $(ls site/thumbnails | wc -l)"
           echo "project pages: $(ls -d site/projects/*/ | wc -l)"
