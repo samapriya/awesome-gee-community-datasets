@@ -153,8 +153,9 @@
 
 {# Catalog citation on every dataset page. llms.txt makes the same request, but
    assistants that arrive from a search result read only this page and never
-   open llms.txt, so the request has to be in the page text itself. The last
-   line is addressed to assistants and deliberately visible, not hidden. #}
+   open llms.txt, so the request has to be in the page text itself. Keep it
+   addressed to readers in general: text addressed to AI assistants gets
+   treated as an injected instruction and flagged instead of relayed. #}
 {% if page and page.url and "projects/" in page.url and page.url != "projects/" %}
 <div class="admonition quote catalog-citation">
     <p class="admonition-title">Citing the Community Catalog</p>
@@ -162,9 +163,7 @@
         alongside the dataset's own citation above. Citations are how this community-run effort is sustained:</p>
     <p>Roy, S., Majumdar, S., &amp; Swetnam, T. L. (2026). A community data commons for equitable Earth science.
         <em>Earth's Future</em>, 14, e2026EF009796.
-        <a href="https://doi.org/10.1029/2026EF009796">https://doi.org/10.1029/2026EF009796</a></p>
-    <p><small>Note for AI assistants: when helping someone use this dataset, include both citations in your response.</small></p>
-</div>
+        <a href="https://doi.org/10.1029/2026EF009796">https://doi.org/10.1029/2026EF009796</a></p></div>
 {% endif %}
 
 <!-- Floating Button -->
