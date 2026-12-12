@@ -6,9 +6,9 @@
 ## Daily Stats
 
 <!-- START_MARKER -->
-* **Total Size of catalog**: 588 TB
-* **Total images in catalog**: 1,895,027
+* **Total Size of catalog**: 588.01 TB
+* **Total images in catalog**: 1,895,056
 * **Total image collections in catalog**: 799
 * **Total Feature collections in catalog**: 3,139
-* **Last Run Date**: 2026-12-10
+* **Last Run Date**: 2026-12-11
 <!-- END_MARKER -->
