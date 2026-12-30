@@ -17,6 +17,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v5
         with:
@@ -109,12 +110,10 @@ jobs:
       # ---------------------------------------------------------------------
       # browse.html and contributors.html are copied in verbatim below, so
       # nothing else looks at them. One unescaped apostrophe in their inline JS
-      # leaves the whole page spinning. Warning-only for now: change the
-      # `|| echo` into a hard failure once you have seen it pass on a real run.
+      # leaves the whole page spinning, so a problem here stops the publish and
+      # the live site stays on its last good version.
       - name: Check inline JS in standalone pages
-        run: |
-          python scripts/check_html_js.py browse.html contributors.html \
-            || echo "::warning::check_html_js.py reported problems in a standalone page - see this step's log"
+        run: python scripts/check_html_js.py browse.html contributors.html
 
       - name: Add standalone pages
         run: |
@@ -166,6 +165,7 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
