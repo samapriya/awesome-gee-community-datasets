@@ -125,9 +125,9 @@
     "total_contributions": 8,
     "open_issues": 2,
     "closed_issues": 3,
-    "open_prs": 1,
+    "open_prs": 0,
     "merged_prs": 1,
-    "closed_prs": 1,
+    "closed_prs": 2,
     "years": {
       "2026": 7,
       "2025": 1
@@ -642,6 +642,23 @@
     },
     "last_contribution_date": "2024-01-10T22:22:05Z",
     "avatar_local": "assets/avatars/nkeikon_fc2bacf2.png"
+  },
+  {
+    "github_login": "SolidandStrong",
+    "display_name": "SolidandStrong",
+    "avatar_url": "https://avatars.githubusercontent.com/u/104705946?v=4",
+    "profile_url": "https://github.com/SolidandStrong",
+    "total_contributions": 2,
+    "open_issues": 2,
+    "closed_issues": 0,
+    "open_prs": 0,
+    "merged_prs": 0,
+    "closed_prs": 0,
+    "years": {
+      "2026": 2
+    },
+    "last_contribution_date": "2026-12-30T14:20:33Z",
+    "avatar_local": "assets/avatars/SolidandStrong_9cf3a8da.png"
   },
   {
     "github_login": "zimmermaps",
@@ -1223,6 +1240,57 @@
     },
     "last_contribution_date": "2025-12-26T05:01:23Z",
     "avatar_local": "assets/avatars/santanuremote_78add921.png"
+  },
+  {
+    "github_login": "taza-ae",
+    "display_name": "Taza",
+    "avatar_url": "https://avatars.githubusercontent.com/u/368176604?v=4",
+    "profile_url": "https://github.com/taza-ae",
+    "total_contributions": 1,
+    "open_issues": 1,
+    "closed_issues": 0,
+    "open_prs": 0,
+    "merged_prs": 0,
+    "closed_prs": 0,
+    "years": {
+      "2026": 1
+    },
+    "last_contribution_date": "2026-12-28T06:40:37Z",
+    "avatar_local": "assets/avatars/taza-ae_33b24701.png"
+  },
+  {
+    "github_login": "qqq196988",
+    "display_name": "qqq196988",
+    "avatar_url": "https://avatars.githubusercontent.com/u/95468902?v=4",
+    "profile_url": "https://github.com/qqq196988",
+    "total_contributions": 1,
+    "open_issues": 1,
+    "closed_issues": 0,
+    "open_prs": 0,
+    "merged_prs": 0,
+    "closed_prs": 0,
+    "years": {
+      "2026": 1
+    },
+    "last_contribution_date": "2026-12-25T11:31:09Z",
+    "avatar_local": "assets/avatars/qqq196988_134c1e46.png"
+  },
+  {
+    "github_login": "raian-pollock",
+    "display_name": "raian-pollock",
+    "avatar_url": "https://avatars.githubusercontent.com/u/229527834?v=4",
+    "profile_url": "https://github.com/raian-pollock",
+    "total_contributions": 1,
+    "open_issues": 1,
+    "closed_issues": 0,
+    "open_prs": 0,
+    "merged_prs": 0,
+    "closed_prs": 0,
+    "years": {
+      "2026": 1
+    },
+    "last_contribution_date": "2026-12-15T19:26:32Z",
+    "avatar_local": "assets/avatars/raian-pollock_d696b604.png"
   },
   {
     "github_login": "caoy10048",
