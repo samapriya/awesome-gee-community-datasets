@@ -158,8 +158,8 @@ jobs:
           echo "project pages: $(ls -d site/projects/*/ | wc -l)"
           echo "avatars:       $(ls site/assets/avatars | wc -l)"
 
-      - # v4 excludes dotfiles by default; this build emits none (verified).
-        uses: actions/upload-pages-artifact@v4
+      - # v4 and later exclude dotfiles by default; this build emits none (verified).
+        uses: actions/upload-pages-artifact@v5
         with:
           path: site
 

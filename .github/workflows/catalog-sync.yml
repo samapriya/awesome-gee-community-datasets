@@ -1,10 +1,9 @@
-# Replaces: community_data_parse.yml (gee_catalog), badges.yml, examples_zip.yml, json_sync.yml
+# Replaces: community_data_parse.yml (gee_catalog), badges.yml, examples_zip.yml
 #
 # Everything derived from files a human edits is rebuilt here, in one job, with
 # one commit and one push:
 #   community_datasets.json          -> community_datasets.jsonl / .csv
 #                                    -> "Community Datasets" badge (gist)
-#                                    -> GCS copy of the .jsonl
 #   awesome-gee-catalog-examples/    -> awesome-gee-catalog-examples.zip
 name: catalog_sync
 
@@ -54,18 +53,11 @@ jobs:
             | zip -X -q -@ awesome-gee-catalog-examples.zip
 
       - name: Commit and push
-        id: commit
         run: |
           git add community_datasets.jsonl community_datasets.csv awesome-gee-catalog-examples.zip
           if git diff --cached --quiet; then
             echo "Nothing changed"
-            echo "jsonl_changed=false" >> "$GITHUB_OUTPUT"
             exit 0
-          fi
-          if git diff --cached --name-only | grep -qx community_datasets.jsonl; then
-            echo "jsonl_changed=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "jsonl_changed=false" >> "$GITHUB_OUTPUT"
           fi
 
           git config user.name  "github-actions[bot]"
@@ -107,33 +99,3 @@ jobs:
             }
           }' | gh api --method PATCH "/gists/$GIST_ID" --input - --silent
           echo "Badge set to $count"
-
-      # Runs when the .jsonl actually changed, or on a manual run (which is how
-      # the old json_sync.yml worked). Remove the jsonl_changed condition below
-      # to go back to manual-only uploads.
-      - name: Decide whether to upload to GCS
-        id: gcs
-        env:
-          HAS_CREDS: ${{ secrets.GCP_CREDENTIALS != '' }}
-          WANTED: ${{ steps.commit.outputs.jsonl_changed == 'true' || github.event_name == 'workflow_dispatch' }}
-        run: |
-          if [ "$HAS_CREDS" = "true" ] && [ "$WANTED" = "true" ]; then
-            echo "run=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "run=false" >> "$GITHUB_OUTPUT"
-            echo "Skipping GCS upload (creds present: $HAS_CREDS, upload wanted: $WANTED)"
-          fi
-
-      - if: steps.gcs.outputs.run == 'true'
-        uses: google-github-actions/auth@v3
-        with:
-          credentials_json: ${{ secrets.GCP_CREDENTIALS }}
-
-      - if: steps.gcs.outputs.run == 'true'
-        uses: google-github-actions/setup-gcloud@v3
-
-      - name: Upload JSONL to GCS
-        if: steps.gcs.outputs.run == 'true'
-        env:
-          GCS_FILE_PATH: ${{ secrets.GCS_FILE_PATH }}
-        run: gcloud storage cp community_datasets.jsonl "$GCS_FILE_PATH"

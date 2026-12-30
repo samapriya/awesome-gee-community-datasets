@@ -16,6 +16,8 @@ on:
 permissions:
   contents: write
   actions: write # to dispatch publish-site.yml
+  issues: read # scripts/issues_summary.py
+  pull-requests: read # scripts/issues_summary.py and scripts/repo_stats.py
 
 concurrency:
   group: scheduled-updates
@@ -53,11 +55,13 @@ jobs:
         run: python scripts/fetch_substack.py
 
       # Both scripts retry each request themselves (scripts/gh_api.py).
+      # They only read public data, so the built-in token is enough. GitHub issues
+      # a new one for every run, so there is no personal token to renew.
       - name: Issues summary -> issues-summary.json, assets/avatars/
         id: issues
         continue-on-error: true
         env:
-          GITHUB_TOKEN: ${{ secrets.ISSUES_TOKEN || secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
         run: python scripts/issues_summary.py
 
@@ -65,7 +69,7 @@ jobs:
         id: repo_stats
         continue-on-error: true
         env:
-          GITHUB_TOKEN: ${{ secrets.ISSUES_TOKEN || secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
         run: python scripts/repo_stats.py
 
