@@ -3877,6 +3877,40 @@
     "avatar_local": "assets/avatars/gena_33e1118e.png"
   },
   {
+    "github_login": "simonff",
+    "display_name": "Simon Ilyushchenko",
+    "avatar_url": "https://avatars.githubusercontent.com/u/1077372?v=4",
+    "profile_url": "https://github.com/simonff",
+    "total_contributions": 1,
+    "open_issues": 0,
+    "closed_issues": 0,
+    "open_prs": 1,
+    "merged_prs": 0,
+    "closed_prs": 0,
+    "years": {
+      "2026": 1
+    },
+    "last_contribution_date": "2026-12-31T20:10:05Z",
+    "avatar_local": "assets/avatars/simonff_cc18bdae.png"
+  },
+  {
+    "github_login": "dependabot[bot]",
+    "display_name": "dependabot[bot]",
+    "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4",
+    "profile_url": "https://github.com/apps/dependabot",
+    "total_contributions": 1,
+    "open_issues": 0,
+    "closed_issues": 0,
+    "open_prs": 1,
+    "merged_prs": 0,
+    "closed_prs": 0,
+    "years": {
+      "2026": 1
+    },
+    "last_contribution_date": "2026-12-30T20:50:45Z",
+    "avatar_local": "assets/avatars/dependabot[bot]_ecdbd473.png"
+  },
+  {
     "github_login": "Wikidepia",
     "display_name": "Akmal",
     "avatar_url": "https://avatars.githubusercontent.com/u/72781956?v=4",
