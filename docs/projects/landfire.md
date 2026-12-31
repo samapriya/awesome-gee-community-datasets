@@ -103,6 +103,9 @@ Sample Code: https://code.earthengine.google.com/?scriptPath=users/sat-io/awesom
 
 The LANDFIRE Annual Disturbance collection provides a continuous record of landscape disturbance across CONUS from 1999 to the present. Each image in this collection represents disturbance detected for a specific calendar year and is named using the convention `LF{release_year}_Dist{disturbance_year}_CONUS`, where `release_year` is the two-digit year of the LANDFIRE product release and `disturbance_year` is the two-digit year the disturbance was mapped. For example, `LF2001_Dist99_CONUS` captures disturbances from 1999, released as part of the LF 2001 product. A single LF release may bundle multiple disturbance years — for instance, the LF 2001 release includes annual disturbance rasters spanning 1999 through 2007. This means the LF release year and the disturbance year encoded in the filename are independent: users should refer to the `disturbance_year` portion of the filename to identify which year's landscape changes are represented.
 
+!!! warning "Upstream year shift in LF2022_Dist21_CONUS and LF2022_Dist22_CONUS"
+    Several large 2021 wildfires are absent from `LF2022_Dist21_CONUS` and instead coded as disturbed in `LF2022_Dist22_CONUS`. 11 of 63 large 2021 fires totaling 2.1 million acres — including the Dixie and Bootleg fires — appear in `Dist22` rather than `Dist21`; one other fire, the 2022 Trail Ridge fire in Montana, showed a same-to-next-year shift into `Dist23`. When querying `ANNUAL-DIST` for 2021 wildfires, inspect both `Dist21` and `Dist22` or cross-check against MTBS perimeters.
+
 ```js
 // LANDFIRE Annual Disturbance Collection (1999–present)
 var annualDist = ee.ImageCollection("projects/sat-io/open-datasets/landfire/ANNUAL-DIST");
