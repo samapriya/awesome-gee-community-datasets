@@ -1242,6 +1242,40 @@
     "avatar_local": "assets/avatars/santanuremote_78add921.png"
   },
   {
+    "github_login": "ahmatjan2020",
+    "display_name": "ahmatjan2020",
+    "avatar_url": "https://avatars.githubusercontent.com/u/60960466?v=4",
+    "profile_url": "https://github.com/ahmatjan2020",
+    "total_contributions": 1,
+    "open_issues": 1,
+    "closed_issues": 0,
+    "open_prs": 0,
+    "merged_prs": 0,
+    "closed_prs": 0,
+    "years": {
+      "2027": 1
+    },
+    "last_contribution_date": "2027-01-01T06:42:08Z",
+    "avatar_local": "assets/avatars/ahmatjan2020_8f1a1570.png"
+  },
+  {
+    "github_login": "gudaleon",
+    "display_name": "Alex Neumann",
+    "avatar_url": "https://avatars.githubusercontent.com/u/11670255?v=4",
+    "profile_url": "https://github.com/gudaleon",
+    "total_contributions": 1,
+    "open_issues": 1,
+    "closed_issues": 0,
+    "open_prs": 0,
+    "merged_prs": 0,
+    "closed_prs": 0,
+    "years": {
+      "2027": 1
+    },
+    "last_contribution_date": "2027-01-01T00:26:40Z",
+    "avatar_local": "assets/avatars/gudaleon_51ba0eb6.png"
+  },
+  {
     "github_login": "taza-ae",
     "display_name": "Taza",
     "avatar_url": "https://avatars.githubusercontent.com/u/368176604?v=4",
